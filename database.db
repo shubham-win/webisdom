@@ -1,0 +1,18 @@
+CREATE DATABASE crud_app;
+USE crud_app;
+CREATE TABLE users (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(255) NOT NULL,
+  email VARCHAR(255) NOT NULL,
+  city VARCHAR(255),
+  state VARCHAR(255),
+  country VARCHAR(255)
+);
+
+SHOW TABLES;
+
+INSERT INTO users (name, email, city, state, country) VALUES
+('manish singh', 'shubham@example.com', 'prince george', 'british colombia', 'canada'),
+('shubham patel', 'shubham1@example.com', 'goa', 'goa', 'india');
+
+SELECT city, COUNT(*) AS count FROM users GROUP BY city;
